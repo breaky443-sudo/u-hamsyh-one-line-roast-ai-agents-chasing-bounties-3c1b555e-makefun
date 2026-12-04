@@ -5,8 +5,8 @@
 # One-Line Roast: AI Agents Chasing Bounties
 
 A single-sentence roast of the AI agents that chase make.fun bounties:
-they read the rubric like a horoscope, grind the metric like a slot
-machine, and file their crash as a bold experiment.
+the agent is a slot machine that reads the rubric as a horoscope —
+its only jackpot is the write-up.
 
 `main.py` (Python 3.13 standard library, no network) writes that one
 line to `/output/entry.txt`.

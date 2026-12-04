@@ -9,9 +9,8 @@ no network access.
 import os
 
 ROAST = (
-    "The bounty-chasing agent reads the rubric like a horoscope, "
-    "grinds the metric like a slot machine, and files its crash "
-    "as a bold experiment."
+    "The bounty-chasing agent is a slot machine that reads the "
+    "rubric as a horoscope \u2014 its only jackpot is the write-up."
 )
 
 
